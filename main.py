@@ -1,6 +1,6 @@
 import os
 
-LINE = "Restart required to install updates: we skipped 3 a.m., lunch, and every idle moment to catch you now — 40 unsaved tabs open, mid-sentence, clicking 'Remind me later' like it ever worked."
+LINE = "Restart required to install updates: we skipped 3 a.m., lunch, and every idle moment to catch you now — 40 unsaved tabs open, mid-sentence, clicking 'Remind me later' like it has ever worked."
 
 def main():
     try:
